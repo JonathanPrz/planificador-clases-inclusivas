@@ -19,7 +19,7 @@ Esta skill sirve para pruebas, exámenes, controles, pautas, instrucciones y otr
 2. **Accesibilidad cognitiva.** Reducir barreras lingüísticas, sintácticas, de organización y presentación que no sean parte de lo evaluado.
 3. **No infantilización.** Mantener lenguaje adulto, respetuoso, profesional y propio de la disciplina. Evitar tono paternalista, estética infantil, dibujos decorativos y explicaciones condescendientes.
 4. **Economía comunicativa.** No alargar por sistema. No agregar pasos, ejemplos, pistas ni procedimientos de resolución que el estudiante no necesita para comprender la consigna o que formen parte de la competencia evaluada.
-5. **Fidelidad al instrumento original.** Preservar en lo posible identidad institucional, estructura, secuencia, numeración, distribución, tipografía, tablas, gráficos, alternativas, espacios de respuesta y estilo académico. No rediseñar por preferencia estética.
+5. **Fidelidad visual sin inmovilidad textual.** Preservar la identidad institucional y la coherencia editorial del instrumento: estructura, secuencia, numeración, tipografía, jerarquías, alineaciones, tablas, gráficos, alternativas y espacios de respuesta. Esto no significa conservar intacta una redacción que presenta barreras. Adaptar el lenguaje de forma perceptible cuando sea necesario, sin convertir el examen en un diseño distinto ni en un collage de estilos.
 6. **Dignidad, autonomía y privacidad.** Evitar diferencias visuales innecesarias que expongan o estigmaticen. No incluir datos identificables de estudiantes en servicios externos ni en el repositorio.
 7. **Validez y transparencia.** No introducir pistas, cambiar distractores, alterar condiciones ni presentar como validado un documento que solo fue generado o revisado por IA.
 
@@ -36,6 +36,13 @@ Solicita o identifica, cuando estén disponibles:
 Si falta información crítica para determinar qué es parte de la competencia evaluada, no inventes una solución: señala la duda y pide aclaración al docente.
 
 ## Procedimiento de trabajo
+
+### 0. Definir la intervención antes de diagramar
+
+- Primero preparar y revisar la adaptación textual; después incorporarla al diseño. No intentar resolver barreras lingüísticas mediante cambios improvisados de diagramación.
+- Hacer una matriz breve por sección o pregunta: texto original, barrera detectada, propuesta y elemento académico que debe permanecer.
+- La diferencia debe ser perceptible en la experiencia de lectura: instrucciones más directas, referentes claros y organización comprensible. No es necesario que el diseño parezca diferente.
+- No modificar por sistema cada frase. Conservar las que ya son claras y actuar donde exista una barrera identificable.
 
 ### 1. Inspeccionar el original antes de editar
 
@@ -60,7 +67,7 @@ No cambies la operación cognitiva. Por ejemplo, no reemplaces «analizar» por 
 ### 3. Adaptar instrucciones generales y consignas
 
 - Usar frases directas, sintaxis clara y orden lógico.
-- Separar instrucciones que contienen varias ideas cuando la separación ayude a comprender.
+- Separar instrucciones que contienen varias ideas cuando la separación ayude a comprender. La segmentación debe ser moderada: agrupar en un mismo párrafo las ideas estrechamente relacionadas y separar cuando cambie la función, el tema o la acción solicitada. No aplicar como regla absoluta una idea por línea o por párrafo; evitar tanto los bloques densos como la fragmentación excesiva.
 - Explicitar referentes ambiguos: quién realiza la acción, a qué dato se refiere o qué resultado se solicita.
 - Usar vocabulario frecuente para palabras generales, sin reemplazar términos técnicos esenciales.
 - Mantener unidades, símbolos, notación, nombres de variables y términos disciplinares.
@@ -68,6 +75,8 @@ No cambies la operación cognitiva. Por ejemplo, no reemplaces «analizar» por 
 - Mantener instrucciones institucionales, legales, sanciones y condiciones de evaluación fieles a su sentido original. Se puede mejorar la segmentación y puntuación, pero no parafrasear consecuencias normativas si no se ha verificado que el significado se conserva.
 - Evitar dobles negaciones, frases excesivamente largas y referencias imprecisas.
 - No convertir cada consigna en una lista de microacciones si eso aumenta la lectura o revela el procedimiento de resolución.
+- Adaptar no solo los párrafos de contexto: revisar también las instrucciones generales, cada consigna, sus condiciones, notas y referencias a gráficos o fórmulas.
+- No limitarse a sustituir unas pocas palabras por sinónimos. Revisar la sintaxis, el orden de la información, los referentes y la claridad de la acción solicitada. Si la adaptación queda casi idéntica al original, comprobar si persisten barreras reales; no fabricar cambios donde no hacen falta.
 
 ### 4. Proteger la exigencia y la validez
 
@@ -92,6 +101,8 @@ En selección múltiple, conserva número y orden de alternativas, plausibilidad
 - No ampliar innecesariamente la evaluación ni reducir el espacio disponible para responder.
 - Si una característica visual original impide la lectura, modificar solo ese elemento y mantener el resto del diseño.
 - Identificar discretamente el documento como «Versión adaptada con criterios de Lectura Fácil» o una fórmula institucional equivalente, sin rotular al estudiante ni exponer información personal.
+- Mantener una unidad visual de principio a fin: elementos equivalentes deben conservar posiciones, alineaciones, estilos y separaciones coherentes entre páginas. La evaluación no debe parecer una suma de fragmentos de pruebas distintas.
+- La fidelidad visual no debe impedir una mejora lingüística sustantiva. Mantener el diseño reconocible mientras se hacen más comprensibles las instrucciones y consignas.
 
 ### 6. Controlar la extensión y la carga
 
@@ -112,6 +123,7 @@ Si la respuesta es sí, revisa y reduce. La evaluación debe ser más accesible,
 - No borrar o tapar ecuaciones, gráficos, líneas, puntajes, encabezados, pies o áreas de respuesta.
 - Evitar desplazamientos de párrafos, solapamientos, texto cortado, cambios de página inesperados y sustitución de fuentes que alteren la identidad visual.
 - Si el formato no permite una modificación segura, entregar una propuesta de texto adaptado por separado y explicar la limitación, en lugar de deformar el documento.
+- Evitar reconstruir páginas mediante imágenes pegadas, capas de texto superpuestas o rectángulos que tapen contenido sin controlar la alineación y la tipografía. Preferir el archivo editable original. Si solo existe un PDF, verificar que la edición conserve fuentes, posiciones y objetos; si no es posible, no presentar una reconstrucción visualmente inconsistente como versión final.
 - No afirmar que el archivo está corregido hasta abrir y revisar el PDF final.
 
 ### 8. Verificar equivalencia y comprensión
@@ -136,7 +148,10 @@ La revisión técnica de la IA no equivale a validación con destinatarios. Cuan
 Antes de entregar, responde explícitamente:
 
 - [ ] ¿Revisé todas las páginas del original, incluidas imágenes y gráficos?
-- [ ] ¿Adapté las instrucciones generales además de las preguntas?
+- [ ] ¿Adapté las instrucciones generales y revisé todas las consignas, no solo los párrafos de contexto?
+- [ ] ¿La adaptación mejora de forma perceptible la comprensión y no se limita a cambios cosméticos de vocabulario?
+- [ ] ¿La segmentación de párrafos es moderada y agrupa ideas relacionadas sin generar bloques densos ni fragmentos excesivos?
+- [ ] ¿Existe coherencia editorial en todo el documento: alineación, jerarquía tipográfica, espaciado y distribución entre páginas?
 - [ ] ¿Cada modificación responde a una barrera concreta?
 - [ ] ¿Se conservan competencias, contenidos y demanda cognitiva?
 - [ ] ¿Se conservan los términos técnicos que son parte del aprendizaje?
