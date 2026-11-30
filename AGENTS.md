@@ -46,6 +46,7 @@ App web (sin backend/build) para planificación inclusiva en educación superior
 - Cada tema cita su fuente en una nota breve (WCAG 2.2 y W3C WAI, UNE 153101 e Inclusion Europe, Orientaciones DEC Mineduc 2022, Epilepsy Foundation, leyes 21.015, 21.690 y 21.790). Si se cambia una cifra legal, verificarla en BCN Ley Chile
 - Las fuentes de `docs/catalogo/apoyos-nuevos.json` (campo `fuentes`) están en `referencesData` con la fuente «Catálogo de apoyos». Si se agrega una fuente al catálogo, agregarla también ahí
 - La Gem de lectura fácil es externa: mantener el aviso de no pegar datos de estudiantes
+- La metodología reutilizable para adaptar evaluaciones de educación superior mediante Lectura Fácil está en `skills/lectura-facil-evaluaciones/SKILL.md`; aplicar sus criterios de equivalencia académica, no infantilización, economía comunicativa y fidelidad visual
 
 ### 0b. DUA (dua.js)
 - Acciones redactadas como lo que se planifica hacer (infinitivo), con `when` por etapa (antes, durante o después de la clase)
